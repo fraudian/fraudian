@@ -9,8 +9,18 @@ Feel free to check out my repositories and projects, and don't hesitate to reach
 ---
 
 ### My Interests
-- Uploading random stuff to Github when I feel like it.
-- Content Creation.
+- Uploading random stuff to GitHub when I feel like it.
+- Content Creation & small projects
+- Mobile systems and security (iOS)
+- AI (exploring how it works)
 
 ---
+
+### Goals (kinda)
+- Learn more Python and improve at it
+- Try out C++ / C# at some point
+- Make more useful projects instead of random stuff
+
+---
+
 Thanks for stopping by ✌️
